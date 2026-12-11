@@ -69,33 +69,6 @@ Production-ready minimal REST API template using Express.ts, Sequelize and MySQL
 
 
 ---
-### [Origin Private File System API](https://github.com/anthonybudd/opfs.ts)
-
-<a href="https://github.com/anthonybudd/opfs.ts"><img src="https://raw.githubusercontent.com/anthonybudd/opfs.ts/master/.github/assets/logo.svg"></a>
-
-![Language](https://img.shields.io/badge/Language-Node.ts-success?style=flat)
-
-A minimal TypeScript API for the [Origin Private File System](https://developer.mozilla.org/en-US/docs/Web/API/File_System_API/Origin_private_file_system) using `fs` function names. 
-
-- 📘 Documentation
-- ✅ Full Test Coverage
-- ☁️ Installable with NPM
-
-```sh
-npm i @anthonycbudd/opfs.ts
-```
-
-```ts
-import opfs from '@anthonycbudd/opfs.ts';
-
-const dir = await opfs.mkdir('personal/notes');
-await opfs.write('personal/notes/test.txt', 'Hello World', );
-await opfs.exists('personal/notes/test.txt');
-await opfs.unlink('personal/notes/test.txt');
-await opfs.readDir('personal/notes');
-```
-
----
 
 ### [Building a CPU, Language & Compiler in TypeScript](https://github.com/anthonybudd/TS-CPU)
 
