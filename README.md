@@ -31,10 +31,11 @@ Senior full-stack engineer with over 15 years of experience building production 
   </a> -->
 </p>
 
+<!-- 
 | <a href="https://www.upwork.com/services/product/development-it-on-prem-cryptocurrency-exchange-infrastructure-1729571406733246464"><img width="500" src="https://raw.githubusercontent.com/anthonybudd/anthonybudd/master/img/product-infra.png?v=1"> I Can Build Your On-Prem Infrastructure.<br/>From $50,000</a> | <a href="https://www.upwork.com/services/product/development-it-bespoke-node-js-enterprise-grade-saas-mvp-1718712762925244416"><img width="500" src="https://raw.githubusercontent.com/anthonybudd/anthonybudd/master/img/product-mvp.png?v=1"> I Can Build Your App in 28 days.<br/>From $15,000</a>|
 | -- | -- |
 
-<!-- <p align="center">
+<p align="center">
   <a href="https://www.upwork.com/freelancers/anthonybudd">
   UpWork.com/freelancers/AnthonyBudd
   </a>
@@ -108,6 +109,17 @@ This repo is a technical proof of concept showing an LLM running client-side in 
 
 ---
 
+<a href="https://github.com/anthonybudd/s3-from-scratch">
+  <img width="300" src="https://raw.githubusercontent.com/anthonybudd/anthonybudd/master/img/s3.png">
+</a>
+
+### [An Attempt At Building Enterprise-grade S3 Infrastructure From Bare Metal](https://github.com/anthonybudd/s3-from-scratch)
+
+Over the past few years I’ve been thinking about how I could build SaaS and deploy it on my own infrastructure without needing to use any cloud platforms like AWS or GCP. In this repo I document my progress on building a clone of AWS S3 that functions the same as S3 (automated bucket deployment, dynamically expanding volumes, security, etc) using an exclusively open-source technology stack.
+
+---
+
+
 ### [ShadCN Vue3 SaaS Template](https://github.com/anthonybudd/Shadcn-Vue-SaaS-Template)
 
 <a href="https://github.com/anthonybudd/Shadcn-Vue-SaaS-Template">
@@ -129,16 +141,6 @@ cp .env.example .env
 npm i
 npm run dev
 ```
-
----
-
-<a href="https://github.com/anthonybudd/s3-from-scratch">
-  <img width="300" src="https://raw.githubusercontent.com/anthonybudd/anthonybudd/master/img/s3.png">
-</a>
-
-### [An Attempt At Building Enterprise-grade S3 Infrastructure From Bare Metal](https://github.com/anthonybudd/s3-from-scratch)
-
-Over the past few years I’ve been thinking about how I could build SaaS and deploy it on my own infrastructure without needing to use any cloud platforms like AWS or GCP. In this repo I document my progress on building a clone of AWS S3 that functions the same as S3 (automated bucket deployment, dynamically expanding volumes, security, etc) using an exclusively open-source technology stack.
 
 ---
 
